@@ -1,6 +1,6 @@
 Welcome to the disk.frame wiki!
 
-# How does disk.frame works?
+# How does disk.frame work?
 Many of `disk.frame`'s functions, such as `map` and `delayed` are just convenience functions to let you perform the same operation on each chunk. The convenience comes from the fact that it loads every chunk into a data.table/data.frame and does the saving to disk automatically.
 
 # Working time
