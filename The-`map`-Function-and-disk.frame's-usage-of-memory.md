@@ -1,0 +1,1 @@
+In disk.frame each chunk of a data set is stored as fst files. The most common way of working with a file is to use the map function. The map function takes as arguments a disk.frame and a function(CHUNK), the function is applied to each chunk. By default, the application is lazy, meaning that the results are not returned immediately. 
