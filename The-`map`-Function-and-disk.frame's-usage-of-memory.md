@@ -5,3 +5,6 @@ If run lazily (the default), the user has to call collect on the resultant "disk
 Normally, parallel processing is performed by map. And the number of parallel processes defaults to the number of physical CPU cores (so hyperthreading on Intel CPUs do not double the number of processes. A process is also called a worker. So the amount of memories required should be sufficient to carry N simultaneous operations of f(CHUNK) where N is the number of workers.
 
 Also, one has remember that each workrt is independent and do not have access to variable crated by another to worker. However, all workers have access to variables in the global environment that it can detect as being used. So when can a global variable be detected? Generally it can be detected if it was used in open code, but not so if it's used in a string e.g. glue::glue("bar {{vars1}}") is not going to work.
+
+To change the number of workers run setup_disk.frame(workers=N). For example if you are running out of memory of think that it is not using enough workers. 
+
