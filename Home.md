@@ -8,12 +8,9 @@ I only work on Sunday morning on disk.frame to avoid this eating into my other (
 
 # TODO: convenience disk.frame syntax proposal
 ```r
-disk.frame_code({
-  libname(a, path1)
-  libname(b, path2)
-
-  a~disk.frame2 = delayed(b~disk.frame1, some_fn)
-})
+a = libname(path1)
+b = libname(path2)
+a$disk.frame2 = delayed(b$disk.frame1, some_fn)
 ```
 
 # Scaling out as a cluster
