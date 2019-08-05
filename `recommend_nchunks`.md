@@ -1,0 +1,1 @@
+There is a function to recommend nchunks. It takes the byte size of a CSV file and uses some heuristic to "guess" the number of chunks needed based on the amount of memory and available cores.
