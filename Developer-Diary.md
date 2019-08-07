@@ -1,3 +1,8 @@
+# 2019-08-07
+Got a maintainer email from Martina Schmirl. I need to reduce the title to less than 65 characters and there were a number of requirements for running the examples. 
+
+Fixing them now. 
+
 # 2019-08-06
 
 Adding examples to every function. BORING!!! But I think will be super-useful for other users.
