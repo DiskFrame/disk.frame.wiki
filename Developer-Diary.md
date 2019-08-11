@@ -1,3 +1,16 @@
+# 2019-08-11
+Fixed more issues with the CRAN submission including converting all cases of T/F to TRUE/FALSE and making sure that I use `message()` which I had never known about instead of `print()` for printing user messages. There were some other fixes including not writing to user's filespace and write to `tempdir()` only. Also, I cannot use more than 2 cores, so I had to comment `setup_disk.frame()` as that may use more than 2 cores.
+
+After fixing all that I went to submit but was greeted with 
+
+> Submission server vacation from on Aug. 9, 2019 to Aug 18, 2019
+
+> During this time, the submission of packages is not possible.
+
+> Sorry for any inconvenience
+
+This is OK. I will just submit one week later. 
+
 # 2019-08-07
 Got a maintainer email from Martina Schmirl. I need to reduce the title to less than 65 characters and there were a number of requirements for running the examples. 
 
