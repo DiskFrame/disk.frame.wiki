@@ -1,3 +1,11 @@
+# 2019-08-12
+Decided to download some NYC taxi data and ran it through converting to disk.frame. It ran remarkably well with no issues. But then I realized the `map` actually had parallelism disabled as it was using `lapply` only, so I switched it back to `future_lapply`.
+
+I then decided to double-check the Fannie Mae tutorials are still working. And then I realized that I can save so much code now that my `csv_to_disk.frame` can naturally handle multiple CSVs in one go instead of having to manually do a `rbindlist.disk.frame`. As I was running through the code I realized how a lack of progress reporting was making the user-experience less than ideal, so I tried to use `.progress` implemented by `furrr` to display basic progress bars, like this
+
+> Converting CSV to disk.frame:
+>  Progress: ──────────────────────────────────────                           100%
+
 # 2019-08-11
 Fixed more issues with the CRAN submission including converting all cases of T/F to TRUE/FALSE and making sure that I use `message()` which I had never known about instead of `print()` for printing user messages. There were some other fixes including not writing to user's filespace and write to `tempdir()` only. Also, I cannot use more than 2 cores, so I had to comment `setup_disk.frame()` as that may use more than 2 cores.
 
