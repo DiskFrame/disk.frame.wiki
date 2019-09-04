@@ -1,3 +1,16 @@
+# 2019-09-04
+Finally came up with ways to fix the 30G load bugs! Turns out data.table was greedy and tries to mmap the whole file when it is bigger than RAM! So had to use some other chunk reader to bring in the lines and let `fread` parse them. Also checked out LaF. Initially, I couldn't figure out how it worked, but I remembered chunked and I took a look at the source, and then I understood how to use LaF. The LaF docs are really bare-bone. Too bare-bone. I am sure they would have more users, if the documentation was better and if they had bothered to implemented some function that makes it straightforward to use. But currently, you have to create this dm from a file and open the dm with `laf_open` before you can process it with `process_blocks`!?! Why not just make a function called `process_csv_file_by_chunk` and let the user input a file? 
+
+I also looked at `iotools`. Too complicated. Same issue with `LaF`, so won't be using it.
+
+disk.frame beats spark too! Anyone else wanna challenge?
+
+Also found `bigreadr` which has similar designs to `disk.frame` but the author is too busy to work on it. Would have been a good collaboration project though.
+
+# 2019-09-03
+Got a couple of people asking disk.frame question! One I was able to solve. The person added chunks manually, but the chunks were named from 1.fst etc. This use-case I had catered for but decided to remove. Now I have added it back in.
+Another person asked about reading in a 30G file. He wrote a blog on doing it with sparklyr. Spark required him to combine the data into one big CSV before loading into spark. Whereas with disk.frame, you can just load the files individually! 
+
 # 2019-08-12
 Decided to download some NYC taxi data and ran it through converting to disk.frame. It ran remarkably well with no issues. But then I realized the `map` actually had parallelism disabled as it was using `lapply` only, so I switched it back to `future_lapply`.
 
