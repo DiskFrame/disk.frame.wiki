@@ -1,3 +1,6 @@
+# 2019-09-08
+Woke to a couple of issues submitted by a user. The way he uses the package is quite surprising but I think represents what a normal user would do. So I fixed the issues. I was working on a Julia dataframe serialiser, but I had to put that down and focus on it. Very happy that I was able to resolve the issues and made some changes to my code.
+
 # 2019-09-04
 Finally came up with ways to fix the 30G load bugs! Turns out data.table was greedy and tries to mmap the whole file when it is bigger than RAM! So had to use some other chunk reader to bring in the lines and let `fread` parse them. Also checked out LaF. Initially, I couldn't figure out how it worked, but I remembered chunked and I took a look at the source, and then I understood how to use LaF. The LaF docs are really bare-bone. Too bare-bone. I am sure they would have more users, if the documentation was better and if they had bothered to implemented some function that makes it straightforward to use. But currently, you have to create this dm from a file and open the dm with `laf_open` before you can process it with `process_blocks`!?! Why not just make a function called `process_csv_file_by_chunk` and let the user input a file? 
 
