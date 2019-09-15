@@ -1,3 +1,8 @@
+# 2019-09-15
+I think it's the right to submit 0.1.1 given now that there's a bit more documentation some new functions and fixed a pretty big bug with reading files bigger than available RAM. 
+
+However, I ran into some pretty serious issues with building vignette. After trying many things, I accidentally found `devtools::clean_vignettes()`. Hopefully, it will work out! And nope it didn't work!
+
 # 2019-09-08
 Woke to a couple of issues submitted by a user. The way he uses the package is quite surprising but I think represents what a normal user would do. So I fixed the issues. I was working on a Julia dataframe serialiser, but I had to put that down and focus on it. Very happy that I was able to resolve the issues and made some changes to my code.
 
