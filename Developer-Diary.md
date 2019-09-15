@@ -3,6 +3,8 @@ I think it's the right to submit 0.1.1 given now that there's a bit more documen
 
 However, I ran into some pretty serious issues with building vignette. After trying many things, I accidentally found `devtools::clean_vignettes()`. Hopefully, it will work out! And nope it didn't work!
 
+Turns out my `.Rbuildignore` was having some weird interference with the vignette by excluding some of vignette. So I reverted `.Rbuildignore` and the check passed with 1 note which was that some folders are non-standard and appear in the build folder! Ok So now I just ignore those! I created a `misc` folder to keep random stuff that I don't need.
+
 # 2019-09-08
 Woke to a couple of issues submitted by a user. The way he uses the package is quite surprising but I think represents what a normal user would do. So I fixed the issues. I was working on a Julia dataframe serialiser, but I had to put that down and focus on it. Very happy that I was able to resolve the issues and made some changes to my code.
 
