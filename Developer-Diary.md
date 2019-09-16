@@ -1,3 +1,10 @@
+# 2019-09-16
+The CRAN submission is really quick if your package is already on CRAN. I just submitted and it gave an error that I think is caused by the vignette cache, so I deleted the cache and resubmit. When I woke up in the morning, it's on CRAN! I still have to wait a few days for the Windows binary to compile though. So I will publicise it after that because most users are Windows.
+
+After I got home today I started writing the GLM functions and I found out just how unreliable both {`biglm`} and {`speedglm`} are and neither are managed on open-source platforms, so it's hard to contribute. I once contacted the author of {`speedglm`} to suggest a feature of some sort and he replied but wanted me to hold his hand on how to use Github over email. I tried my best, but I don't he is using Github.
+
+This also reminds of the time I email the author of {`biglm`} to tell him about how `default` as a column name will cause issues because the word default is a reserved word in SQLite and if your package talks to SQLite you must make sure that `'default'` is passed instead of just `default`. That never got anywhere either and I ended up hosting a fixed version of biglm, just for that.
+
 # 2019-09-15
 I think it's the right to submit 0.1.1 given now that there's a bit more documentation some new functions and fixed a pretty big bug with reading files bigger than available RAM. 
 
