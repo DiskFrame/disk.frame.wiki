@@ -7,6 +7,8 @@ There is the pesky sample_frac which is causing warnings with the cran checks. S
 
 Also found that the author of drake starred {disk.frame} today!
 
+I wanted to find a way to make some cash for {disk.frame} and wanted research options. Decided to take a look at NumFOCUS shop and found that they are using spreadshirt, so I've done the same. Their interface is often confusing and it will take a while to customise the designs, so I will need to cut down on the product before I go on there again. The prices are crazy too. I will not put it on the funding page for now.
+
 # 2019-09-16
 The CRAN submission is really quick if your package is already on CRAN. I just submitted and it gave an error that I think is caused by the vignette cache, so I deleted the cache and resubmit. When I woke up in the morning, it's on CRAN! I still have to wait a few days for the Windows binary to compile though. So I will publicise it after that because most users are Windows.
 
