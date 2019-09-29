@@ -1,3 +1,12 @@
+# 2019-09-29
+Started work on introducing `chunk_group_by` so that `group_by` is reserved for a grander group-by framework. This might be a lot of work so I've started a new branch. I recall Dask had a framework but it's difficult to find the exact page. I will do the same.
+
+Also did some thinking around how to incorporate disk.frame with drake, which is a fantastic tool. I actually wanted to use drake in the backend to enable restartable operations. In the early days of {disk.frame}, I found that {future} often fails. So a restartable operation was kind of important. Now that future is much more stable, it's less urgent to implement restartable, and also I want to focus on bug fixes, documentation, usage guides, rather than new features.
+
+There is the pesky sample_frac which is causing warnings with the cran checks. So I need to look at it next week.
+
+Also found that the author of drake starred {disk.frame} today!
+
 # 2019-09-16
 The CRAN submission is really quick if your package is already on CRAN. I just submitted and it gave an error that I think is caused by the vignette cache, so I deleted the cache and resubmit. When I woke up in the morning, it's on CRAN! I still have to wait a few days for the Windows binary to compile though. So I will publicise it after that because most users are Windows.
 
