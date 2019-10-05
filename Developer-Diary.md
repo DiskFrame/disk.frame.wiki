@@ -1,3 +1,8 @@
+# 2019-10-05
+I broke the master branch. And Bruno couldn't install the package to check if a bug has been fixed! It has. 
+
+Now I need to set up Travis etc properly!
+
 # 2019-09-29
 Started work on introducing `chunk_group_by` so that `group_by` is reserved for a grander group-by framework. This might be a lot of work so I've started a new branch. I recall Dask had a framework but it's difficult to find the exact page. I will do the same.
 
