@@ -1,3 +1,6 @@
+# 2019-10-06
+Started the boring journey to updating all tests to write to the `tempdir()`. Up to test-group-by.R
+
 # 2019-10-05
 I broke the master branch. And Bruno couldn't install the package to check if a bug has been fixed! It has. 
 
