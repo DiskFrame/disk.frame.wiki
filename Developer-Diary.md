@@ -1,5 +1,5 @@
 # 2019-10-13
-Performed a review of Jacky Poon's PR on sorting. 
+Performed a review of Jacky Poon's PR on `hard_arrange` which is technically quite excellent. 
 
 # 2019-10-06
 Started the boring journey to updating all tests to write to the `tempdir()`. Up to test-group-by.R
