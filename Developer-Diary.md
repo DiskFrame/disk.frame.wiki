@@ -1,3 +1,8 @@
+# 2019-10-20
+Did a search of "disk.frame" on Twitter and LinkedIn and found that so many people have tweeted and posted about disk.frame already and have it useful. One person did say disk.frame was "messy" with too many dependencies though. Which is kinda true, but given a tool with no dependency that doesn't solve my problems vs one with lots of dependencies but does, I know which one I will choose. So I shall begin the journey to minimise dependencies at some point.
+
+I have asked Jacky to be included as a contributor on CRAN for his amazing contribution in hard sorting.
+
 # 2019-10-13
 Performed a review of Jacky Poon's PR on `hard_arrange` which is technically quite excellent. 
 
