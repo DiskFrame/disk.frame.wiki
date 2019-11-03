@@ -1,3 +1,8 @@
+# 2019-11-03
+Spend last weekend moving, so didn't do much, and this morning was spent on Julia's JDF.jl and FastGroupBy.jl so there was no much done on disk.frame. But I need to continue at this pace and only work on Sunday mornings on open source to prevent burn out.
+
+Someone reported the difficulty in getting rid of progress bar. I think I want to spend some time on that. The 5th Nov is Melbourne cup so it's a holiday. So I will see if I get time to fix that.
+
 # 2019-10-20
 Did a search of "disk.frame" on Twitter and LinkedIn and found that so many people have tweeted and posted about disk.frame already and have it useful. One person did say disk.frame was "messy" with too many dependencies though. Which is kinda true, but given a tool with no dependency that doesn't solve my problems vs one with lots of dependencies but does, I know which one I will choose. So I shall begin the journey to minimise dependencies at some point.
 
